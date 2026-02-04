@@ -1,0 +1,227 @@
+/**
+ * Live Adjustment Columns Styles
+ *
+ * Styles for the inline-editable threshold columns on PO Candidates list:
+ * Low Stock Alert, Preferred Stock, Order Increment
+ *
+ * @package QuadicaPurchasingManagement
+ */
+
+/* Column headers - subtle highlight to indicate editable group */
+.wp-list-table.posts th.column-qpm_stock_alert,
+.wp-list-table.posts th.column-qpm_preferred_stock,
+.wp-list-table.posts th.column-qpm_order_increment {
+	background-color: #e8f4fc;
+	border-left: 1px solid #c5dde9;
+	width: 85px;
+	min-width: 70px;
+}
+
+.wp-list-table.posts th.column-qpm_stock_alert {
+	border-left: 2px solid #2271b1;
+}
+
+.wp-list-table.posts th.column-qpm_order_increment {
+	border-right: 2px solid #2271b1;
+}
+
+/* Cell styling - light blue background */
+.wp-list-table.posts td.column-qpm_stock_alert,
+.wp-list-table.posts td.column-qpm_preferred_stock,
+.wp-list-table.posts td.column-qpm_order_increment {
+	background-color: #f0f8ff;
+	border-left: 1px solid #d4e6f1;
+	padding: 4px 6px;
+	vertical-align: middle;
+}
+
+.wp-list-table.posts td.column-qpm_stock_alert {
+	border-left: 2px solid #2271b1;
+}
+
+.wp-list-table.posts td.column-qpm_order_increment {
+	border-right: 2px solid #2271b1;
+}
+
+/* Striped rows adjustment */
+.wp-list-table.posts .alternate td.column-qpm_stock_alert,
+.wp-list-table.posts .alternate td.column-qpm_preferred_stock,
+.wp-list-table.posts .alternate td.column-qpm_order_increment {
+	background-color: #e5f2fb;
+}
+
+/* Input cell container */
+.qpm-threshold-cell {
+	display: flex;
+	align-items: center;
+	gap: 4px;
+	position: relative;
+}
+
+/* Number input styling */
+.qpm-threshold-input {
+	width: 65px;
+	max-width: 100%;
+	padding: 4px 6px;
+	font-size: 13px;
+	line-height: 1.4;
+	border: 1px solid #8c8f94;
+	border-radius: 3px;
+	background-color: #fff;
+	color: #2c3338;
+	transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+.qpm-threshold-input:focus {
+	border-color: #2271b1;
+	box-shadow: 0 0 0 1px #2271b1;
+	outline: none;
+}
+
+.qpm-threshold-input:disabled {
+	background-color: #f0f0f1;
+	color: #8c8f94;
+	cursor: not-allowed;
+	border-color: #c3c4c7;
+}
+
+/* Remove spinner arrows on number input */
+.qpm-threshold-input::-webkit-outer-spin-button,
+.qpm-threshold-input::-webkit-inner-spin-button {
+	-webkit-appearance: none;
+	margin: 0;
+}
+
+.qpm-threshold-input[type="number"] {
+	-moz-appearance: textfield;
+}
+
+/* Status indicator */
+.qpm-threshold-status {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 16px;
+	height: 16px;
+	font-size: 11px;
+	flex-shrink: 0;
+	opacity: 0;
+	transition: opacity 0.2s ease-in-out;
+}
+
+.qpm-threshold-status.visible {
+	opacity: 1;
+}
+
+/* Saving state */
+.qpm-threshold-cell.saving .qpm-threshold-input {
+	border-color: #dba617;
+	background-color: #fcf9e8;
+}
+
+.qpm-threshold-cell.saving .qpm-threshold-status::before {
+	content: "";
+	width: 12px;
+	height: 12px;
+	border: 2px solid #dba617;
+	border-top-color: transparent;
+	border-radius: 50%;
+	animation: qpm-spin 0.8s linear infinite;
+}
+
+/* Saved state */
+.qpm-threshold-cell.saved .qpm-threshold-input {
+	border-color: #00a32a;
+	background-color: #edfaef;
+}
+
+.qpm-threshold-cell.saved .qpm-threshold-status {
+	color: #00a32a;
+}
+
+.qpm-threshold-cell.saved .qpm-threshold-status::before {
+	content: "✓";
+}
+
+/* Error state */
+.qpm-threshold-cell.error .qpm-threshold-input {
+	border-color: #d63638;
+	background-color: #fcf0f1;
+}
+
+.qpm-threshold-cell.error .qpm-threshold-status {
+	color: #d63638;
+}
+
+.qpm-threshold-cell.error .qpm-threshold-status::before {
+	content: "✕";
+}
+
+/* Recalculating state (for entire row) */
+.qpm-threshold-cell.recalculating .qpm-threshold-input {
+	border-color: #72aee6;
+	background-color: #e8f4fc;
+}
+
+/* N/A placeholder */
+.qpm-threshold-na {
+	color: #8c8f94;
+	font-style: italic;
+}
+
+/* Spinner animation */
+@keyframes qpm-spin {
+	to {
+		transform: rotate(360deg);
+	}
+}
+
+/* Row recalculation indicator */
+tr.qpm-recalculating {
+	position: relative;
+}
+
+tr.qpm-recalculating::after {
+	content: "";
+	position: absolute;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	background: rgba(114, 174, 230, 0.1);
+	pointer-events: none;
+}
+
+/* Tooltip styling (relies on native title, but enhance if needed) */
+.qpm-threshold-input[title] {
+	cursor: help;
+}
+
+.qpm-threshold-input:disabled[title] {
+	cursor: not-allowed;
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 1400px) {
+	.wp-list-table.posts th.column-qpm_stock_alert,
+	.wp-list-table.posts th.column-qpm_preferred_stock,
+	.wp-list-table.posts th.column-qpm_order_increment {
+		width: 75px;
+		min-width: 65px;
+	}
+
+	.qpm-threshold-input {
+		width: 58px;
+		padding: 3px 4px;
+		font-size: 12px;
+	}
+}
+
+/* Ensure columns don't collapse too much on narrow screens */
+@media screen and (max-width: 1200px) {
+	.column-qpm_stock_alert,
+	.column-qpm_preferred_stock,
+	.column-qpm_order_increment {
+		display: none;
+	}
+}

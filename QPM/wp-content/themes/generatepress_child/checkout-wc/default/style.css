@@ -1,0 +1,102 @@
+/**
+Template Name: Midas
+Author: CheckoutWC
+Author URI: https://www.checkoutwc.com
+Description: The base CheckoutWC plugin template.
+Version: 4.0.0
+Supports: header-background, footer-background, order-pay, order-received, breadcrumb-colors
+ */
+
+/* Dynamic Tariff Management - Customer Messaging Styles */
+.dtm-pricing-message {
+    padding: 12px 16px;
+    margin: 0;
+    border-radius: 6px;
+    font-size: 14px;
+    line-height: 1.4;
+    display: none; /* Hidden by default */
+    border: 1px solid #d1d5db;
+    background-color: #f9fafb;
+    color: #374151;
+    font-family: inherit; /* Match CheckoutWC typography */
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+    text-align: left;
+}
+
+.dtm-pricing-message.dtm-show {
+    display: inline-block;
+    max-width: 400px; /* Prevent message from being too wide */
+}
+
+/* Enhanced styling for different message types */
+.dtm-pricing-message.dtm-price-increased {
+    border-left: 4px solid #ef4444; /* Red accent for price increases */
+    background-color: #fef2f2;
+    border-color: #fecaca;
+    color: #991b1b;
+}
+
+.dtm-pricing-message.dtm-price-decreased {
+    border-left: 4px solid #10b981; /* Green accent for price decreases */
+    background-color: #f0fdf4;
+    border-color: #bbf7d0;
+    color: #065f46;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .dtm-pricing-message {
+        font-size: 13px;
+        padding: 10px 12px;
+        border-radius: 4px;
+    }
+    
+    .dtm-pricing-message.dtm-show {
+        max-width: 250px; /* Smaller max-width on mobile */
+    }
+    
+    .dtm-header-flex {
+        gap: 15px; /* Reduce gap on mobile */
+    }
+}
+
+/* Header layout adjustments */
+.dtm-header-flex {
+    display: flex;
+    align-items: center;
+    min-height: 60px;
+    gap: 20px; /* Exactly 20px between logo and message */
+    flex-wrap: nowrap; /* Keep items on same line */
+}
+
+#cfw-logo-container {
+    flex-shrink: 0; /* Prevent logo from shrinking */
+    display: flex; /* Ensure logo container uses flexbox */
+    align-items: center; /* Center logo vertically */
+}
+
+/* Logo styling to work with CheckoutWC background image method */
+.cfw-logo .logo {
+    background-color: var(--cfw-header-background-color);
+    background-image: var(--cfw-logo-url);
+    background-position: center left;
+    background-repeat: no-repeat;
+    background-size: contain;
+    height: 40px !important; /* Set reasonable height */
+    width: 200px !important; /* Set reasonable width */
+    display: block !important; /* Ensure logo is visible */
+    min-width: 150px; /* Minimum width for small logos */
+}
+
+#cfw-logo-container {
+    flex-shrink: 0; /* Prevent logo from shrinking */
+    display: flex; /* Ensure logo container uses flexbox */
+    align-items: center; /* Center logo vertically */
+}
+
+#dtm-checkout-message {
+    flex: 0 0 auto; /* Don't grow or shrink, natural width */
+    margin: 0;
+    white-space: normal; /* Allow text wrapping within the message */
+    word-wrap: break-word; /* Break long words if needed */
+}

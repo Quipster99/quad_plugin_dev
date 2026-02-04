@@ -1,0 +1,13 @@
+## Testing Environment
+   - **Testing Site**: `https://env-luxeonstarleds-clux.kinsta.cloud/wp-admin/`
+   - **GitHub Repository**: `https://github.com/Quipster99/kinsta_dev (main branch)`
+   - **PLUGIN_NAME**: `quadica-purchasing-management`
+   - **SSH Access**:
+     - **Basic connect**: `ssh luxeonstarleds@34.71.83.227 -p 25730`
+     - **Testing Site Access Variables**
+       - **TESTING_SITE_URL:** `https://env-luxeonstarleds-clux.kinsta.cloud`
+       - **HOST:** `34.71.83.227`
+       - **PORT:** `25730`
+       - **USER:** `luxeonstarleds`
+       - **KEY:** `ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAILZ7zAD4UfGxu8r0awLRgNkovZ24HNwTLm2HvfBnl/+L kinsta_dev_key`
+       - **PATH:** `/www/luxeonstarleds_546/public`

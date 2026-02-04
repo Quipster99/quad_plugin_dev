@@ -1,0 +1,54 @@
+DTM CATALOG PRICING INTEGRATION TEST REPORT
+======================================================================
+
+Test Date: 2025-11-06T20:28:55.692Z
+Site: https://env-luxeonstarleds-clux.kinsta.cloud
+
+OVERVIEW
+----------------------------------------------------------------------
+Known Products Tested: 0
+Verified (Price Match): 0 ✅
+Errors (Price Mismatch): 0 ❌
+Warnings: 4 ⚠️
+
+CATEGORY DETAILS
+----------------------------------------------------------------------
+
+CUSMA Compliant
+  URL: https://env-luxeonstarleds-clux.kinsta.cloud/product-category/cusma-compliant/
+  Expected Rate: 21.7%
+  Products Found: 20
+  Issues:
+    - No known test products found in CUSMA Compliant category
+
+LED Drivers
+  URL: https://env-luxeonstarleds-clux.kinsta.cloud/product-category/led-drivers/
+  Expected Rate: 21.7%
+  Products Found: 20
+  Issues:
+    - No known test products found in LED Drivers category
+
+Heatsinks
+  URL: https://env-luxeonstarleds-clux.kinsta.cloud/product-category/thermal-management/heatsinks/
+  Expected Rate: 23.9%
+  Products Found: 20
+  Issues:
+    - No known test products found in Heatsinks category
+
+LED Modules
+  URL: https://env-luxeonstarleds-clux.kinsta.cloud/product-category/led-modules/
+  Expected Rate: 21.7%
+  Products Found: 20
+  Issues:
+    - No known test products found in LED Modules category
+
+KNOWN PRODUCTS VERIFICATION
+----------------------------------------------------------------------
+
+ALL ISSUES
+----------------------------------------------------------------------
+1. No known test products found in CUSMA Compliant category
+2. No known test products found in LED Drivers category
+3. No known test products found in Heatsinks category
+4. No known test products found in LED Modules category
+

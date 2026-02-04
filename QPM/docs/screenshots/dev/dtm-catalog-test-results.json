@@ -1,0 +1,180 @@
+{
+  "categories": {
+    "CUSMA Compliant": {
+      "categoryName": "CUSMA Compliant",
+      "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product-category/cusma-compliant/",
+      "products": [
+        {
+          "id": 273872,
+          "name": "Lime LUXEON Z on a Saber Z3 20mm Quad Star Base",
+          "base": 24.8,
+          "rate": 21.7,
+          "expected": 30.18,
+          "displayed": null,
+          "displayedText": null,
+          "status": "NOT_FOUND",
+          "message": "❌ Product not found on category page"
+        },
+        {
+          "id": 273220,
+          "name": "Single L1C1-RYL1000000000 LUXEON C LED mounted to a STAR Base",
+          "base": 10.21,
+          "rate": 23.9,
+          "expected": 12.65,
+          "displayed": null,
+          "displayedText": null,
+          "status": "NOT_FOUND",
+          "message": "❌ Product not found on category page"
+        },
+        {
+          "id": 273005,
+          "name": "Royal-Blue C ES LEDs on a SABER 2 Series Connected Tri-Star LED Module",
+          "base": 8.6,
+          "rate": 21.7,
+          "expected": 10.47,
+          "displayed": null,
+          "displayedText": null,
+          "status": "NOT_FOUND",
+          "message": "❌ Product not found on category page"
+        }
+      ],
+      "screenshot": "docs/screenshots/dev/dtm-catalog-cusma-compliant.png",
+      "errors": []
+    },
+    "LED Drivers": {
+      "categoryName": "LED Drivers",
+      "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product-category/led-drivers/",
+      "products": [
+        {
+          "id": 1645,
+          "name": "350mA BuckToot LED Driver - With Leads",
+          "base": 13.83,
+          "rate": 21.7,
+          "expected": 16.83,
+          "displayed": null,
+          "displayedText": null,
+          "status": "NOT_FOUND",
+          "message": "❌ Product not found on category page"
+        },
+        {
+          "id": 1571,
+          "name": "1000mA Externally Dimmable BuckPuck DC Driver - PCB Mount",
+          "base": 12.29,
+          "rate": 21.7,
+          "expected": 14.96,
+          "displayed": null,
+          "displayedText": null,
+          "status": "NOT_FOUND",
+          "message": "❌ Product not found on category page"
+        },
+        {
+          "id": 1572,
+          "name": "350mA Externally Dimmable BuckPuck DC Driver - PCB Mount",
+          "base": 12.29,
+          "rate": 21.7,
+          "expected": 14.96,
+          "displayed": null,
+          "displayedText": null,
+          "status": "NOT_FOUND",
+          "message": "❌ Product not found on category page"
+        }
+      ],
+      "screenshot": "docs/screenshots/dev/dtm-catalog-led-drivers.png",
+      "errors": []
+    },
+    "Heatsinks": {
+      "categoryName": "Heatsinks",
+      "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product-category/thermal-management/heatsinks/",
+      "products": [
+        {
+          "id": 1816,
+          "name": "40 mm Square x 7 mm High Alpha Heat Sink - 11.5 °C/W",
+          "base": 6.3,
+          "rate": 23.9,
+          "expected": 7.81,
+          "displayed": null,
+          "displayedText": null,
+          "status": "NOT_FOUND",
+          "message": "❌ Product not found on category page"
+        },
+        {
+          "id": 1667,
+          "name": "40 mm Round x 25 mm High Alpha Heat Sink - 8.6 °C/W",
+          "base": 6.68,
+          "rate": 23.9,
+          "expected": 8.28,
+          "displayed": null,
+          "displayedText": null,
+          "status": "NOT_FOUND",
+          "message": "❌ Product not found on category page"
+        },
+        {
+          "id": 1670,
+          "name": "40 mm Round x 40 mm High Alpha Heat Sink - 6.9 °C/W",
+          "base": 7.44,
+          "rate": 23.9,
+          "expected": 9.22,
+          "displayed": null,
+          "displayedText": null,
+          "status": "NOT_FOUND",
+          "message": "❌ Product not found on category page"
+        }
+      ],
+      "screenshot": "docs/screenshots/dev/dtm-catalog-heatsinks.png",
+      "errors": []
+    },
+    "LED Modules": {
+      "categoryName": "LED Modules",
+      "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product-category/led-modules/",
+      "products": [
+        {
+          "id": 273872,
+          "name": "Lime LUXEON Z on a Saber Z3 20mm Quad Star Base",
+          "base": 24.8,
+          "rate": 21.7,
+          "expected": 30.18,
+          "displayed": null,
+          "displayedText": null,
+          "status": "NOT_FOUND",
+          "message": "❌ Product not found on category page"
+        },
+        {
+          "id": 273220,
+          "name": "Single L1C1-RYL1000000000 LUXEON C LED mounted to a STAR Base",
+          "base": 10.21,
+          "rate": 23.9,
+          "expected": 12.65,
+          "displayed": null,
+          "displayedText": null,
+          "status": "NOT_FOUND",
+          "message": "❌ Product not found on category page"
+        },
+        {
+          "id": 273005,
+          "name": "Royal-Blue C ES LEDs on a SABER 2 Series Connected Tri-Star LED Module",
+          "base": 8.6,
+          "rate": 21.7,
+          "expected": 10.47,
+          "displayed": null,
+          "displayedText": null,
+          "status": "NOT_FOUND",
+          "message": "❌ Product not found on category page"
+        }
+      ],
+      "screenshot": "docs/screenshots/dev/dtm-catalog-led-modules.png",
+      "errors": []
+    }
+  },
+  "screenshots": [
+    "docs/screenshots/dev/dtm-catalog-cusma-compliant.png",
+    "docs/screenshots/dev/dtm-catalog-led-drivers.png",
+    "docs/screenshots/dev/dtm-catalog-heatsinks.png",
+    "docs/screenshots/dev/dtm-catalog-led-modules.png"
+  ],
+  "errors": [],
+  "summary": {
+    "total": 12,
+    "passed": 0,
+    "failed": 12
+  }
+}

@@ -1,0 +1,323 @@
+/**
+ * Vendor Comparison Modal Styles
+ *
+ * @package QuadicaPurchasingManagement
+ */
+
+/* Modal overlay and container */
+.qpm-modal {
+	position: fixed;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	z-index: 160000; /* Above WP admin elements */
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.qpm-modal-overlay {
+	position: absolute;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	background: rgba(0, 0, 0, 0.7);
+	backdrop-filter: blur(2px);
+}
+
+.qpm-modal-content {
+	position: relative;
+	background: #fff;
+	border-radius: 4px;
+	box-shadow: 0 5px 25px rgba(0, 0, 0, 0.3);
+	max-width: 95vw;
+	max-height: 90vh;
+	width: 1200px;
+	display: flex;
+	flex-direction: column;
+	z-index: 1;
+}
+
+/* Modal header */
+.qpm-modal-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 20px 24px;
+	border-bottom: 1px solid #ddd;
+	background: #f9f9f9;
+	border-radius: 4px 4px 0 0;
+}
+
+.qpm-modal-header h2 {
+	margin: 0;
+	font-size: 20px;
+	font-weight: 600;
+	color: #23282d;
+}
+
+.qpm-modal-close {
+	background: transparent;
+	border: none;
+	padding: 4px;
+	cursor: pointer;
+	color: #646970;
+	transition: color 0.15s ease-in-out;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.qpm-modal-close:hover,
+.qpm-modal-close:focus {
+	color: #2271b1;
+	outline: none;
+}
+
+.qpm-modal-close .dashicons {
+	width: 24px;
+	height: 24px;
+	font-size: 24px;
+}
+
+/* Modal body */
+.qpm-modal-body {
+	flex: 1;
+	padding: 24px;
+	overflow-y: auto;
+	min-height: 200px;
+}
+
+/* Loading state */
+.qpm-modal-loading {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	padding: 40px 20px;
+}
+
+.qpm-modal-loading p {
+	margin-top: 12px;
+	color: #646970;
+	font-size: 14px;
+}
+
+.qpm-modal-loading .spinner {
+	margin: 0;
+	float: none;
+}
+
+/* Error and empty states */
+.qpm-modal-error,
+.qpm-modal-empty {
+	padding: 20px 0;
+}
+
+/* Offers table */
+.qpm-modal-offers table {
+	margin: 0;
+	border: 1px solid #c3c4c7;
+}
+
+.qpm-modal-offers th {
+	font-weight: 600;
+	text-align: left;
+	padding: 12px 10px;
+	background: #f6f7f7;
+	border-bottom: 1px solid #c3c4c7;
+}
+
+.qpm-modal-offers td {
+	padding: 12px 10px;
+	vertical-align: middle;
+}
+
+/* Column widths */
+.qpm-col-select {
+	width: 60px;
+	text-align: center !important;
+}
+
+.qpm-col-vendor {
+	width: 120px;
+}
+
+.qpm-col-part {
+	width: 200px;
+}
+
+.qpm-col-price {
+	width: 100px;
+	text-align: right !important;
+}
+
+.qpm-col-stock {
+	width: 120px;
+	text-align: right !important;
+}
+
+.qpm-col-lead-time {
+	width: 120px;
+	text-align: right !important;
+}
+
+/* Radio button styling */
+.qpm-modal-offers input[type="radio"] {
+	margin: 0;
+	cursor: pointer;
+}
+
+/* Auto-selected vendor highlighting */
+.qpm-offer-row.qpm-auto-selected {
+	background-color: #f0f6fc !important;
+}
+
+.qpm-offer-row.qpm-auto-selected td {
+	font-weight: 600;
+}
+
+/* Auto-selected badge */
+.qpm-auto-badge {
+	display: inline-block;
+	background: #2271b1;
+	color: #fff;
+	font-size: 11px;
+	font-weight: 600;
+	padding: 3px 8px;
+	border-radius: 3px;
+	margin-left: 8px;
+	text-transform: uppercase;
+	letter-spacing: 0.3px;
+}
+
+/* List table button injection */
+.qpm-vendor-actions-inline {
+	margin-top: 6px;
+}
+
+.qpm-vendor-list-button {
+	display: inline-flex !important;
+	align-items: center;
+	gap: 4px;
+	margin-top: 4px;
+}
+
+.qpm-vendor-list-button .dashicons {
+	margin: 0;
+	line-height: 1;
+}
+
+/* Vendor name with badge */
+.qpm-vendor-name {
+	display: flex;
+	align-items: center;
+	text-transform: capitalize;
+}
+
+/* Price formatting */
+.qpm-price {
+	font-family: 'Courier New', Courier, monospace;
+	font-weight: 600;
+}
+
+.qpm-price::before {
+	content: '$';
+	margin-right: 2px;
+	color: #646970;
+}
+
+/* Stock availability */
+.qpm-stock {
+	font-weight: 600;
+}
+
+.qpm-stock.qpm-stock-sufficient {
+	color: #00a32a;
+}
+
+.qpm-stock.qpm-stock-insufficient {
+	color: #d63638;
+}
+
+/* Lead time */
+.qpm-lead-time {
+	color: #646970;
+}
+
+/* Modal footer */
+.qpm-modal-footer {
+	display: flex;
+	align-items: center;
+	justify-content: flex-end;
+	gap: 12px;
+	padding: 16px 24px;
+	border-top: 1px solid #ddd;
+	background: #f9f9f9;
+	border-radius: 0 0 4px 4px;
+}
+
+.qpm-modal-footer .button {
+	min-width: 100px;
+}
+
+/* Disabled save button */
+.qpm-modal-save:disabled {
+	opacity: 0.5;
+	cursor: not-allowed;
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 1280px) {
+	.qpm-modal-content {
+		width: 90vw;
+	}
+
+	.qpm-col-part {
+		width: 150px;
+	}
+}
+
+@media screen and (max-width: 960px) {
+	.qpm-modal-content {
+		width: 95vw;
+		max-height: 95vh;
+	}
+
+	.qpm-modal-body {
+		padding: 16px;
+	}
+
+	.qpm-modal-header,
+	.qpm-modal-footer {
+		padding: 16px;
+	}
+
+	.qpm-col-part {
+		width: auto;
+		min-width: 120px;
+	}
+}
+
+@media screen and (max-width: 782px) {
+	.qpm-modal-header h2 {
+		font-size: 18px;
+	}
+
+	.qpm-modal-offers th,
+	.qpm-modal-offers td {
+		padding: 8px 6px;
+		font-size: 13px;
+	}
+
+	.qpm-col-lead-time {
+		display: none;
+	}
+}
+
+/* Hide bulk action checkboxes on PO Candidates list */
+.post-type-quad_po_candidate .wp-list-table .check-column {
+	display: none;
+}

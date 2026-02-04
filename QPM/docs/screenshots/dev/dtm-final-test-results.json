@@ -1,0 +1,67 @@
+{
+  "tested": [
+    {
+      "sku": "SW-01-W5",
+      "name": "Cool White (5650K), LUXEON Rebel ES LED on a SABER 2 Star Base, 235 lm @ 700mA",
+      "basePrice": 5.55,
+      "dtmRate": 21.7,
+      "expectedPrice": 6.75,
+      "displayedPrice": 5.55,
+      "displayedText": "$5.55",
+      "passed": false,
+      "showsBasePriceNotDTM": true
+    },
+    {
+      "sku": "SW-03-W5",
+      "name": "Cool White (5650K), Addressable LUXEON Rebel LEDs on a SABER 2 Tri-Star Base, 705 lm @ 700mA",
+      "basePrice": 12.55,
+      "dtmRate": 21.7,
+      "expectedPrice": 15.27,
+      "displayedPrice": 12.55,
+      "displayedText": "$12.55",
+      "passed": false,
+      "showsBasePriceNotDTM": true
+    },
+    {
+      "sku": "SW-01-T3",
+      "name": "ANSI White (3000K), LUXEON Rebel PLUS LED on a SABER 2 Star Base, 95 lm @ 350mA",
+      "basePrice": 4.85,
+      "dtmRate": 21.7,
+      "expectedPrice": 5.9,
+      "displayedPrice": 4.85,
+      "displayedText": "$4.85",
+      "passed": false,
+      "showsBasePriceNotDTM": true
+    },
+    {
+      "sku": "SW-05-C2",
+      "name": "Cyan (505nm), LUXEON Rebel Color LED on SABER 2 10mm Square Base, 76 lm @ 350mA",
+      "basePrice": 8.38,
+      "dtmRate": 21.7,
+      "expectedPrice": 10.2,
+      "displayedPrice": 8.38,
+      "displayedText": "$8.38",
+      "passed": false,
+      "showsBasePriceNotDTM": true
+    },
+    {
+      "sku": "SZ-01-H9",
+      "name": "Lime LUXEON Z on a Saber Z1 10mm Square Base - 169 lm @ 500mA",
+      "basePrice": 9.09,
+      "dtmRate": 21.7,
+      "expectedPrice": 11.06,
+      "displayedPrice": 9.09,
+      "displayedText": "$9.09",
+      "passed": false,
+      "showsBasePriceNotDTM": true
+    }
+  ],
+  "screenshots": [
+    "docs/screenshots/dev/dtm-catalog-final-test.png"
+  ],
+  "summary": {
+    "total": 5,
+    "passed": 0,
+    "failed": 5
+  }
+}

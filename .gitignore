@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+vendor/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+*.log
+*.cache
+
+# Auth/secrets
+.playwright-auth.json
+*.env
+
+# Test outputs
+pdf_output/

@@ -1,0 +1,31 @@
+{
+  "name": "kinsta_dev",
+  "version": "1.0.0",
+  "description": "WordPress plugin for managing purchasing workflows and processes.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+  "scripts": {
+    "playwright:install": "playwright install",
+    "playwright:screenshot": "playwright screenshot",
+    "test:bom-sync": "node docs/testing/playwright-bom-sync-tests.js",
+    "test:bom-sync:setup": "bash docs/testing/setup-playwright-tests.sh",
+    "test:bom-sync:all": "bash docs/testing/setup-playwright-tests.sh && node docs/testing/playwright-bom-sync-tests.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Quipster99/kinsta_dev.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Quipster99/kinsta_dev/issues"
+  },
+  "homepage": "https://github.com/Quipster99/kinsta_dev#readme",
+  "devDependencies": {
+    "playwright": "^1.57.0"
+  }
+}

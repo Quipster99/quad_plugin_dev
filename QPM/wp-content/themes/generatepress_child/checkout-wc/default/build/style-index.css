@@ -1,0 +1,121 @@
+body{--cfw-cart-summary-background-color:var(--cfw-body-background-color)}
+
+#cfw {
+    line-height: 1.3em;
+}
+
+#cfw-cart .cart-item-row .cfw-cart-item-description .cfw-cart-item-title {
+    font-size: 0.85em;
+}
+
+#cfw-shipping-method h3.cfw-shipping-methods-heading,
+#cfw-billing-methods h3,
+#cfw-payment-method .cfw-billing-address-heading,
+.thwcfe-checkout-section .carrier-details-heading {
+    font-size: 1.2em;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+.thwcfe-checkout-section .carrier-details-heading {
+    margin-top: 5px; 
+}
+
+.carrier_details {
+    background-color: #f4f4f4;
+    padding: 10px 15px;
+    margin-bottom: 0;
+    border-top: 1px solid #dddddd;
+    border-left: 1px solid #dddddd;
+    border-right: 1px solid #dddddd;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+}
+
+.cfw-order-notes-wrap {
+    margin-top:30px;
+    margin-bottom: 50px;
+}
+
+.cfw-order-notes-container .additional-fields {
+    margin-bottom: 30px;
+}
+
+.cfw-order-notes-container .order-comments {
+    min-height: 100px;
+}
+
+.cfw-order-notes-container .additional-fields .description {
+    display: flex;
+    padding-left: 10px;
+    font-size: 0.8em;
+    color: #333333;
+}
+
+.thwcfe-checkout-section .own-carrier-name label,
+.thwcfe-checkout-section .own-carrier-method label {
+    margin-right: 10px;
+}
+
+.checkoutwc .form-row.cfw-label-is-floated .carrier-method-input {
+    padding: 13px 15px;
+}
+
+.select2-container .selection .select2-selection--single {
+    display:flex;
+    align-items: center;
+    height: 48px;
+}
+    
+.select2-selection__arrow {
+    height: 45px !important;
+}
+
+.yay-currency-checkout-notice,
+.cfw-alert-error {
+	border-top: 10px solid #8C1111;
+    border-bottom: none;
+    border-left: none;
+    border-right: none;
+    border-radius: 0;
+	background-color: #8c11110d;
+    color: var(--trus-primary);
+    font-weight: 500;
+    
+}
+
+@media (max-width: 991px) {
+    .yay-currency-checkout-notice {
+        width: 95% !important;
+        margin: 20px auto;
+    }
+}
+
+
+#cfw_login_modal_form .cfw-mb {
+    line-height: 1.3em;
+}
+
+#cfw-shipping-methods {
+    font-size: 0.9em;
+    color: var(--trus-primary);
+}
+
+body.checkout-wc p.shipping-method-description {
+    margin-left: 26px;
+    margin-top: 5px;
+    line-height: 1.2em;
+    font-size: 0.8em;
+}
+
+.cfw-accordion .cfw-payment-methods-wrap .cfw-radio-reveal-content {
+    padding: 20px 20px 20px 50px;
+}
+
+#order_review .thwcfe-section-title {
+    text-align: left;
+}
+
+#order_review .thwcfe-section-title span {
+    display:none;
+}

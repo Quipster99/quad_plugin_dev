@@ -1,0 +1,225 @@
+/**
+ * Shared admin styling primitives for the Quadica Purchasing Management scaffold.
+ */
+
+.qpm-settings,
+.qpm-components,
+.qpm-organizations {
+    max-width: 1100px;
+}
+
+.qpm-settings .description,
+.qpm-components .description,
+.qpm-organizations .description {
+    color: #646970;
+    font-size: 14px;
+    margin: 0 0 24px;
+}
+
+.qpm-settings__card,
+.qpm-components__card,
+.qpm-organizations__card {
+    border: 1px solid #dcdcdc;
+    border-radius: 8px;
+    background: #ffffff;
+    padding: 24px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.qpm-settings__card h2,
+.qpm-components__card h2,
+.qpm-organizations__card h2 {
+    margin-top: 0;
+}
+
+.qpm-settings__card p,
+.qpm-components__card p,
+.qpm-organizations__card p {
+    color: #50575e;
+}
+
+.qpm-settings__module-list,
+.qpm-settings__todo {
+    list-style: none;
+    margin: 16px 0 0;
+    padding: 0;
+}
+
+.qpm-settings__module-list li,
+.qpm-settings__todo li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 0;
+    border-bottom: 1px solid #eef0f2;
+}
+
+.qpm-settings__module-list li:last-child,
+.qpm-settings__todo li:last-child {
+    border-bottom: none;
+}
+
+.qpm-settings__module-name {
+    font-weight: 600;
+}
+
+.qpm-settings__module-status {
+    color: #1d6f42;
+    font-weight: 600;
+}
+
+.qpm-settings__grid,
+.qpm-components__grid,
+.qpm-organizations__grid {
+    display: grid;
+    gap: 24px;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.qpm-settings__card--full,
+.qpm-components__card--full,
+.qpm-organizations__card--full {
+    grid-column: 1 / -1;
+}
+
+#adminmenu a.qpm-menu-active {
+    background: #2271b1;
+    color: #fff;
+    border-radius: 4px;
+}
+
+@media (max-width: 782px) {
+    .qpm-settings__grid,
+    .qpm-components__grid,
+    .qpm-organizations__grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Organizations-specific styles */
+.qpm-organizations__stats {
+    display: flex;
+    gap: 24px;
+    margin: 16px 0;
+}
+
+.qpm-organizations__stat {
+    text-align: center;
+}
+
+.qpm-organizations__stat-number {
+    display: block;
+    font-size: 32px;
+    font-weight: bold;
+    color: #1d6f42;
+}
+
+.qpm-organizations__stat-number--warning {
+    color: #d94f00;
+}
+
+.qpm-organizations__stat-label {
+    display: block;
+    font-size: 12px;
+    color: #646970;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.qpm-organizations__feature-list {
+    list-style: none;
+    margin: 16px 0 0;
+    padding: 0;
+}
+
+.qpm-organizations__feature-list li {
+    padding: 8px 0;
+    border-bottom: 1px solid #eef0f2;
+}
+
+.qpm-organizations__feature-list li:last-child {
+    border-bottom: none;
+}
+
+.qpm-organizations__recent-list {
+    list-style: none;
+    margin: 16px 0 0;
+    padding: 0;
+}
+
+.qpm-organizations__recent-item {
+    border-bottom: 1px solid #eef0f2;
+}
+
+.qpm-organizations__recent-item:last-child {
+    border-bottom: none;
+}
+
+.qpm-organizations__recent-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 0;
+    text-decoration: none;
+    color: inherit;
+}
+
+.qpm-organizations__recent-link:hover {
+    color: #2271b1;
+}
+
+.qpm-organizations__recent-name {
+    font-weight: 600;
+    flex: 1;
+}
+
+.qpm-organizations__recent-id {
+    background: #f0f0f1;
+    color: #50575e;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-family: monospace;
+}
+
+.qpm-organizations__recent-status--hold {
+    background: #d63638;
+    color: #fff;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+/* Purchase Order Status Badges */
+.qpm-status-badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+    line-height: 1.4;
+}
+
+/* Outstanding: Yellow/Orange (warning color) */
+.qpm-status-outstanding {
+    background-color: #fcf8e3;
+    color: #8a6d3b;
+    border: 1px solid #f0ad4e;
+}
+
+/* Partially Received: Blue (info color) */
+.qpm-status-partially-received {
+    background-color: #e5f5fa;
+    color: #00709e;
+    border: 1px solid #00a0d2;
+}
+
+/* Received: Green (success color) */
+.qpm-status-received {
+    background-color: #ecf7ed;
+    color: #1e4620;
+    border: 1px solid #46b450;
+}

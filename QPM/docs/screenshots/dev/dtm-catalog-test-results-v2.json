@@ -1,0 +1,547 @@
+{
+  "categories": {
+    "CUSMA Compliant": {
+      "categoryName": "CUSMA Compliant",
+      "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product-category/cusma-compliant/",
+      "expectedRate": 21.7,
+      "products": [
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/sw-01-w5/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/sw-03-w5/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/sw-01-t3/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/sw-05-c2/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/sw-05-b4/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/sz-01-h9/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/sw-08-w5/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/sw-05-r5/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/sw-05-w5/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/sw-05-g4/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/sw-12-w5/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/sw-01-g4/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/sw-01-v4/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/sw-04-e4/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/sw-01-t9/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/sm-01-h3/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/sw-01-w3/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/sz-05-h2/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/sw-15-r5/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/sw-01-b3/"
+        }
+      ],
+      "screenshot": "docs/screenshots/dev/dtm-catalog-cusma-compliant-v2.png",
+      "issues": [
+        "No known test products found in CUSMA Compliant category"
+      ]
+    },
+    "LED Drivers": {
+      "categoryName": "LED Drivers",
+      "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product-category/led-drivers/",
+      "expectedRate": 21.7,
+      "products": [
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/3021-d-e-1000/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/a011-d-v-350/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/3021-d-e-700/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/3023-d-n-1000/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/3023-d-n-700/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/3023-d-e-700/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/a011-d-v-700/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/3023-d-e-1000/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/3023-d-e-350/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/3021-d-i-1000/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/a009-d-v-2100/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/3021-d-e-350/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/7027-d-350/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/a011-d-v-500/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/3023-d-n-350/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/3021-d-i-700/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/2008b-700/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/4015-d-e-350/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/a009-d-v-1400/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/a009-d-v-1000/"
+        }
+      ],
+      "screenshot": "docs/screenshots/dev/dtm-catalog-led-drivers-v2.png",
+      "issues": [
+        "No known test products found in LED Drivers category"
+      ]
+    },
+    "Heatsinks": {
+      "categoryName": "Heatsinks",
+      "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product-category/thermal-management/heatsinks/",
+      "expectedRate": 23.9,
+      "products": [
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/n25-10b/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/n25-15b/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/lpd25-10b/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/cn40-30b/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/cn40-20b/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/lpd30-25b/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/n50-25b/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/lpd19-10b/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/lpd25-20b/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/lpd50-25b/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/lpd19-4b/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/cn40-40b/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/cn40-45b/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/lpd25-25b/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/n13070-40b/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/lpd19-15b/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/n19-10b/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/lpd50-30b/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/cn50-45b/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/lpd70-15b/"
+        }
+      ],
+      "screenshot": "docs/screenshots/dev/dtm-catalog-heatsinks-v2.png",
+      "issues": [
+        "No known test products found in Heatsinks category"
+      ]
+    },
+    "LED Modules": {
+      "categoryName": "LED Modules",
+      "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product-category/led-modules/",
+      "expectedRate": 21.7,
+      "products": [
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/sw-01-w5/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/sw-03-w5/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/sw-01-t3/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/sw-05-c2/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/sw-05-b4/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/sz-01-h9/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/sw-08-w5/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/sw-05-r5/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/sw-05-w5/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/sw-05-g4/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/sw-12-w5/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/sw-01-g4/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/sw-01-v4/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/sw-04-e4/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/sw-01-t9/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/sm-01-h3/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/sw-01-w3/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/sz-05-h2/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/sw-15-r5/"
+        },
+        {
+          "name": "Unknown",
+          "displayedPrice": null,
+          "priceText": null,
+          "url": "https://env-luxeonstarleds-clux.kinsta.cloud/product/sw-01-b3/"
+        }
+      ],
+      "screenshot": "docs/screenshots/dev/dtm-catalog-led-modules-v2.png",
+      "issues": [
+        "No known test products found in LED Modules category"
+      ]
+    }
+  },
+  "knownProductsFound": [],
+  "screenshots": [
+    "docs/screenshots/dev/dtm-catalog-cusma-compliant-v2.png",
+    "docs/screenshots/dev/dtm-catalog-led-drivers-v2.png",
+    "docs/screenshots/dev/dtm-catalog-heatsinks-v2.png",
+    "docs/screenshots/dev/dtm-catalog-led-modules-v2.png"
+  ],
+  "issues": [
+    "No known test products found in CUSMA Compliant category",
+    "No known test products found in LED Drivers category",
+    "No known test products found in Heatsinks category",
+    "No known test products found in LED Modules category"
+  ],
+  "summary": {
+    "total": 0,
+    "verified": 0,
+    "warnings": 4,
+    "errors": 0
+  }
+}
